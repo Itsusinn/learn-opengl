@@ -1,5 +1,5 @@
 [package]
-name = "another-gl"
+name = "another_gl"
 version = "0.1.0"
 authors = ["Itsusinn奕䜣 <sun@ihsin.dev>"]
 edition = "2018"
