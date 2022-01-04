@@ -214,4 +214,8 @@ impl Scene for Cube {
   fn get_camera(&mut self) -> &mut Camera {
     &mut self.camera
   }
+
+  fn get_name(&self) -> ArcStr {
+    ArcStr::from("cube")
+  }
 }
